@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cat-outerwear",
+    "name": "Верхній одяг",
+    "slug": "outerwear",
+    "description": "Пуховики, куртки та бомбери від культових дизайнерів та колаборацій",
+    "image": "/categories/cat-outerwear.jpg"
+  },
+  {
+    "id": "cat-knitwear",
+    "name": "Світери та кофти",
+    "slug": "knitwear",
+    "description": "Преміальні в'язані світери, худі та зіп-кофти Saint Laurent, Valentino, Burberry",
+    "image": "/categories/cat-knitwear.jpg"
+  },
+  {
+    "id": "cat-t-shirts",
+    "name": "Футболки",
+    "slug": "t-shirts",
+    "description": "Культові та архівні футболки Vetements, ERD, графічні оверсайз моделі",
+    "image": "/categories/cat-t-shirts.jpg"
+  },
+  {
+    "id": "cat-shorts",
+    "name": "Шорти та штани",
+    "slug": "shorts",
+    "description": "Дизайнерські шорти Chrome Hearts, Maison Margiela, Dior, Givenchy",
+    "image": "/categories/cat-shorts.jpg"
+  },
+  {
+    "id": "cat-accessories",
+    "name": "Аксесуари та головні убори",
+    "slug": "accessories",
+    "description": "Шапки Y2K, прикраси та аксесуари для завершення образу",
+    "image": "/categories/cat-accessories.jpg"
+  }
+]

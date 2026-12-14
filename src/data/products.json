@@ -1,0 +1,447 @@
+[
+  {
+    "id": "prod-burberry-samuel",
+    "name": "Зіп-худі Burberry Samuel",
+    "slug": "burberry-samuel",
+    "sku": "CW-BB-SAMUEL",
+    "category_id": "cat-knitwear",
+    "category_name": "Світери та кофти",
+    "brand": "Burberry",
+    "price": 3800,
+    "old_price": 4500,
+    "stock": 5,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": true,
+    "is_new": true,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/burberry-samuel-1.jpg"
+    ],
+    "image": "/products/burberry-samuel-1.jpg",
+    "description": "Культове оверсайз зіп-худі Burberry Samuel з камуфляжною підкладкою капюшона та внутрішньої частини. Преміальна важка бавовна, масивна срібна фурнітура, фірмовий крій. Streetwear luxury archive 1:1 якість.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "weight": "1.1 кг",
+    "origin": "CLAWSIE Archive Selection"
+  },
+  {
+    "id": "prod-1",
+    "name": "Пуховик Moncler 1017 Alyx 9SM",
+    "slug": "moncler-1017-alyx-9sm-puffer",
+    "sku": "CW-MNC-01",
+    "category_id": "cat-outerwear",
+    "category_name": "Верхній одяг",
+    "brand": "Moncler x Alyx",
+    "price": 3500,
+    "old_price": 4200,
+    "stock": 4,
+    "status": "pre_order",
+    "delivery_type": "pre_order",
+    "delivery_days": "14 днів",
+    "is_bestseller": true,
+    "is_new": true,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "images": [
+      "/products/moncler-alyx-1.jpg",
+      "/products/moncler-alyx-2.jpg",
+      "/products/moncler-alyx-3.jpg"
+    ],
+    "image": "/products/moncler-alyx-1.jpg",
+    "description": "Культовий пуховик колаборації Moncler x 1017 Alyx 9SM. Фірмова фурнітура з пряжкою Alyx на комірі, преміальний наповнювач пух/перо, матова водовідштовхувальна тканина. ТОП якість 1:1 до оригіналу.",
+    "production_time": "Доставка 14 днів",
+    "weight": "1.2 кг",
+    "origin": "CLAWSIE Archive Selection"
+  },
+  {
+    "id": "prod-2",
+    "name": "Світер Saint Laurent",
+    "slug": "saint-laurent-sweater",
+    "sku": "CW-SL-02",
+    "category_id": "cat-knitwear",
+    "category_name": "Світери та кофти",
+    "brand": "Saint Laurent",
+    "price": 1800,
+    "old_price": 2200,
+    "stock": 5,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": true,
+    "is_new": true,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "/products/saint-laurent-sweater-1.jpg",
+      "/products/saint-laurent-sweater-2.jpg"
+    ],
+    "image": "/products/saint-laurent-sweater-1.jpg",
+    "description": "Преміальний в'язаний світер від модного дому Saint Laurent. М'яка приємна до тіла пряжа, ідеальна посадка oversize, автентичні бирки та лекала.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "origin": "CLAWSIE Select"
+  },
+  {
+    "id": "prod-3",
+    "name": "Світер Valentino",
+    "slug": "valentino-sweater",
+    "sku": "CW-VAL-03",
+    "category_id": "cat-knitwear",
+    "category_name": "Світери та кофти",
+    "brand": "Valentino",
+    "price": 1800,
+    "old_price": 2100,
+    "stock": 3,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": false,
+    "is_new": true,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "/products/valentino-sweater-1.jpg",
+      "/products/valentino-sweater-2.jpg"
+    ],
+    "image": "/products/valentino-sweater-1.jpg",
+    "description": "Ексклюзивний світер Valentino з фактурним плетінням та дизайнерським принтом. М'яка суміш вовни та бавовни для максимального комфорту.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "origin": "CLAWSIE Select"
+  },
+  {
+    "id": "prod-4",
+    "name": "Кофта Burberry Knit",
+    "slug": "burberry-knit-sweater",
+    "sku": "CW-BUR-04",
+    "category_id": "cat-knitwear",
+    "category_name": "Світери та кофти",
+    "brand": "Burberry",
+    "price": 1700,
+    "old_price": 2000,
+    "stock": 4,
+    "status": "pre_order",
+    "delivery_type": "pre_order",
+    "delivery_days": "14 днів",
+    "is_bestseller": true,
+    "is_new": false,
+    "sizes": [
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/burberry-knit-1.jpg"
+    ],
+    "image": "/products/burberry-knit-1.jpg",
+    "description": "Класична кофта Burberry з виразним фірмовим візерунком. Висока щільність в'язки, ідеально тримає форму та зігріває.",
+    "production_time": "Доставка 14 днів",
+    "origin": "CLAWSIE Select"
+  },
+  {
+    "id": "prod-5",
+    "name": "Кофта Adidas x Jeremy Scott",
+    "slug": "adidas-jeremy-scott-jacket",
+    "sku": "CW-ADJ-05",
+    "category_id": "cat-knitwear",
+    "category_name": "Світери та кофти",
+    "brand": "Adidas Archive",
+    "price": 1900,
+    "old_price": 2400,
+    "stock": 4,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": true,
+    "is_new": true,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "images": [
+      "/products/adidas-jeremy-1.jpg",
+      "/products/adidas-jeremy-2.jpg"
+    ],
+    "image": "/products/adidas-jeremy-1.jpg",
+    "description": "Архівна колаборація Adidas Originals та Jeremy Scott. Сміливий дизайн з крилами, культовий силует, якісна металева блискавка.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "origin": "CLAWSIE Archive"
+  },
+  {
+    "id": "prod-6",
+    "name": "Футболка Vetements Rammstein «Sehnsucht»",
+    "slug": "vetements-rammstein-sehnsucht-tee",
+    "sku": "CW-VET-06",
+    "category_id": "cat-t-shirts",
+    "category_name": "Футболки",
+    "brand": "Vetements",
+    "price": 700,
+    "old_price": 900,
+    "stock": 8,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": true,
+    "is_new": true,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/vetements-rammstein-1.jpg",
+      "/products/vetements-rammstein-2.jpg"
+    ],
+    "image": "/products/vetements-rammstein-1.jpg",
+    "description": "Легендарна футболка Vetements з культовим принтом альбому Rammstein «Sehnsucht». Щільна важка бавовна 260g/m², автентичний оверсайз крій, шовкотрафаретний принт.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "origin": "CLAWSIE Streetwear"
+  },
+  {
+    "id": "prod-7",
+    "name": "Шорти Maison Margiela",
+    "slug": "maison-margiela-shorts",
+    "sku": "CW-MM-07",
+    "category_id": "cat-shorts",
+    "category_name": "Шорти та штани",
+    "brand": "Maison Margiela",
+    "price": 750,
+    "old_price": 950,
+    "stock": 6,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": true,
+    "is_new": false,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/margiela-shorts-1.jpg",
+      "/products/margiela-shorts-2.jpg"
+    ],
+    "image": "/products/margiela-shorts-1.jpg",
+    "description": "Шорти від Maison Margiela з фірмовими білими стібками ззаду. Преміальна французька махра, комфортний пояс на шнурку.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "origin": "CLAWSIE Minimal"
+  },
+  {
+    "id": "prod-8",
+    "name": "Шорти Chrome Hearts",
+    "slug": "chrome-hearts-shorts",
+    "sku": "CW-CH-08",
+    "category_id": "cat-shorts",
+    "category_name": "Шорти та штани",
+    "brand": "Chrome Hearts",
+    "price": 750,
+    "old_price": 1000,
+    "stock": 7,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": true,
+    "is_new": true,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/chrome-hearts-shorts-1.jpg",
+      "/products/chrome-hearts-shorts-2.jpg"
+    ],
+    "image": "/products/chrome-hearts-shorts-1.jpg",
+    "description": "Дизайнерські шорти Chrome Hearts з фірмовими хрестами та готичним шрифтом. Щільний трикотаж найвищої якості.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "origin": "CLAWSIE Dark"
+  },
+  {
+    "id": "prod-9",
+    "name": "Шорти Dior Oblique",
+    "slug": "dior-oblique-shorts",
+    "sku": "CW-DIOR-09",
+    "category_id": "cat-shorts",
+    "category_name": "Шорти та штани",
+    "brand": "Dior",
+    "price": 750,
+    "old_price": 950,
+    "stock": 5,
+    "status": "pre_order",
+    "delivery_type": "pre_order",
+    "delivery_days": "14 днів",
+    "is_bestseller": false,
+    "is_new": false,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/dior-shorts-1.jpg",
+      "/products/dior-shorts-2.jpg"
+    ],
+    "image": "/products/dior-shorts-1.jpg",
+    "description": "Шорти Dior з жакардовим монограмним візерунком Dior Oblique. Люксова якість тканини, брендована фурнітура.",
+    "production_time": "Доставка 14 днів",
+    "origin": "CLAWSIE Luxury"
+  },
+  {
+    "id": "prod-10",
+    "name": "Шорти Givenchy",
+    "slug": "givenchy-shorts",
+    "sku": "CW-GIV-10",
+    "category_id": "cat-shorts",
+    "category_name": "Шорти та штани",
+    "brand": "Givenchy",
+    "price": 700,
+    "old_price": 850,
+    "stock": 4,
+    "status": "pre_order",
+    "delivery_type": "pre_order",
+    "delivery_days": "14 днів",
+    "is_bestseller": false,
+    "is_new": false,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/givenchy-shorts-1.jpg"
+    ],
+    "image": "/products/givenchy-shorts-1.jpg",
+    "description": "Стильні літні шорти Givenchy з контрастним брендингом. Легкий повітропроникний матеріал та зручна посадка.",
+    "production_time": "Доставка 14 днів",
+    "origin": "CLAWSIE Streetwear"
+  },
+  {
+    "id": "prod-11",
+    "name": "Футболка Social Media Killed Romance",
+    "slug": "social-media-killed-romance-tee",
+    "sku": "CW-SMKR-11",
+    "category_id": "cat-t-shirts",
+    "category_name": "Футболки",
+    "brand": "Streetwear Archive",
+    "price": 650,
+    "old_price": 800,
+    "stock": 6,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": false,
+    "is_new": false,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/smkr-tee-1.jpg"
+    ],
+    "image": "/products/smkr-tee-1.jpg",
+    "description": "Концептуальна оверсайз футболка «Social Media Killed Romance». Глибокий чорний колір, зносостійкий графічний принт.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "origin": "CLAWSIE Streetwear"
+  },
+  {
+    "id": "prod-12",
+    "name": "Футболка Enfants Riches Deprimes Fat Kid",
+    "slug": "enfants-riches-deprimes-fat-kid-tee",
+    "sku": "CW-ERD-12",
+    "category_id": "cat-t-shirts",
+    "category_name": "Футболки",
+    "brand": "Enfants Riches Déprimés",
+    "price": 750,
+    "old_price": 950,
+    "stock": 5,
+    "status": "pre_order",
+    "delivery_type": "pre_order",
+    "delivery_days": "14 днів",
+    "is_bestseller": true,
+    "is_new": false,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "/products/erd-tee-1.jpg"
+    ],
+    "image": "/products/erd-tee-1.jpg",
+    "description": "Архівна панк-кутюр футболка Enfants Riches Déprimés. Ефект vintage wash, зістарена фактура, знаковий принт.",
+    "production_time": "Доставка 14 днів",
+    "origin": "CLAWSIE Archive"
+  },
+  {
+    "id": "prod-13",
+    "name": "Шапка Y2K Letter Velve Beanie",
+    "slug": "y2k-letter-velve-beanie",
+    "sku": "CW-BN-13",
+    "category_id": "cat-accessories",
+    "category_name": "Аксесуари та головні убори",
+    "brand": "Y2K Archive",
+    "price": 350,
+    "old_price": 450,
+    "stock": 12,
+    "status": "active",
+    "delivery_type": "on_hand",
+    "delivery_days": "1-3 дні",
+    "is_bestseller": true,
+    "is_new": true,
+    "sizes": [
+      "One Size"
+    ],
+    "images": [
+      "/products/y2k-beanie-1.jpg"
+    ],
+    "image": "/products/y2k-beanie-1.jpg",
+    "description": "Трендова в'язана біні в естетиці Y2K / Opium. М'яка щільна в'язка, універсальний розмір, стильний акцент для образу.",
+    "production_time": "В наявності на руках (1-3 дні)",
+    "origin": "CLAWSIE Accessories"
+  },
+  {
+    "id": "prod-14",
+    "name": "UK Flag Streetwear Graphic Tee",
+    "slug": "uk-flag-streetwear-tee",
+    "sku": "CW-UKF-14",
+    "category_id": "cat-t-shirts",
+    "category_name": "Футболки",
+    "brand": "Streetwear Archive",
+    "price": 700,
+    "old_price": 850,
+    "stock": 6,
+    "status": "pre_order",
+    "delivery_type": "pre_order",
+    "delivery_days": "14 днів",
+    "is_bestseller": false,
+    "is_new": true,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ],
+    "images": [
+      "/products/uk-flag-tee-1.jpg"
+    ],
+    "image": "/products/uk-flag-tee-1.jpg",
+    "description": "Стрітвір футболка з гранжевим принтом британського прапора. Вільний силует, натуральна бавовна 100%, преміальна якість.",
+    "production_time": "Доставка 14 днів",
+    "origin": "CLAWSIE Streetwear"
+  }
+]
